@@ -1,5 +1,23 @@
+# Python / environment
 .venv/
 __pycache__/
 *.pyc
+
+# Saved chat conversations (private)
 chats/
+
+# Claude Code files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Confidential / secrets
 .env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+credentials*.json
+*token*
